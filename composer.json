@@ -1,6 +1,15 @@
 {
   "name": "sukrugulesi/laravel-ai-helper",
   "description": "Simple Laravel AI wrapper (OpenAI) providing AI::chat() and AI::complete() facade methods.",
+  "keywords": ["laravel", "openai", "ai", "chatgpt", "wrapper", "facade"],
+  "homepage": "https://github.com/sukrugulesi/laravel-ai-helper",
+  "support": {
+    "issues": "https://github.com/sukrugulesi/laravel-ai-helper/issues",
+    "source": "https://github.com/sukrugulesi/laravel-ai-helper"
+  },
+  "authors": [
+    {"name": "Sukru Gulesi", "role": "Developer"}
+  ],
   "type": "library",
   "license": "MIT",
   "autoload": {
