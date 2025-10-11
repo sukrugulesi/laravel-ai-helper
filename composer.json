@@ -1,0 +1,32 @@
+{
+  "name": "sukrugulesi/laravel-ai-helper",
+  "description": "Simple Laravel AI wrapper (OpenAI) providing AI::chat() and AI::complete() facade methods.",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Sukrugulesi\\LaravelAiHelper\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Sukrugulesi\\LaravelAiHelper\\AIServiceProvider"
+      ],
+      "aliases": {
+        "AI": "Sukrugulesi\\LaravelAiHelper\\Facades\\AI"
+      }
+    }
+  },
+  "require": {
+    "php": ">=8.1",
+    "illuminate/support": ">=10.0",
+    "guzzlehttp/guzzle": "^7.8"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^8.0",
+    "phpunit/phpunit": "^10.0"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
